@@ -29,9 +29,9 @@ export default function Home() {
             </dl>
           </div>
           <div className="hero-mosaic" aria-hidden="true">
-            <SedeVisual sede={sedes[1]} tall />
-            <SedeVisual sede={sedes[0]} />
-            <SedeVisual sede={sedes[3]} />
+            <SedeVisual sede={sedes[1]} tall eager sizes="(max-width: 860px) 60vw, 30vw" />
+            <SedeVisual sede={sedes[0]} eager sizes="(max-width: 860px) 40vw, 22vw" />
+            <SedeVisual sede={sedes[3]} eager sizes="(max-width: 860px) 40vw, 22vw" />
           </div>
         </div>
       </section>

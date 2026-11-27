@@ -37,8 +37,16 @@ export default async function SedePage({ params }: PageProps<"/sedes/[slug]">) {
               </ul>
               <Link href="#visita" className="btn btn-orange">Reservar visita</Link>
             </div>
-            <SedeVisual sede={sede} tall />
+            <SedeVisual sede={sede} tall eager sizes="(max-width: 860px) 100vw, 50vw" />
           </div>
+        </div>
+      </section>
+
+      <section className="galeria-section">
+        <div className="container galeria">
+          {sede.fotos.slice(1).map((_, i) => (
+            <SedeVisual key={i} sede={sede} index={i + 1} sizes="(max-width: 560px) 100vw, 50vw" />
+          ))}
         </div>
       </section>
 

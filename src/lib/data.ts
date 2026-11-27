@@ -14,6 +14,7 @@ export type Sede = {
   horario: string;
   destacados: string[];
   tono: "naranja" | "tinta" | "arena" | "salvia";
+  fotos: { src: string; alt: string }[];
 };
 
 export const sedes: Sede[] = [
@@ -32,6 +33,11 @@ export const sedes: Sede[] = [
     horario: "Lunes a viernes 7:30–21:00 · Acceso 24/7 para residentes",
     destacados: ["Terraza interior", "Cabinas de llamada", "Zona silenciosa", "Duchas"],
     tono: "arena",
+    fotos: [
+      { src: "/fotos/chamberi-1.jpg", alt: "Zona de descanso luminosa con butacas blancas y lámpara de pie" },
+      { src: "/fotos/chamberi-2.jpg", alt: "Despacho con pared verde, escritorio de madera y plantas" },
+      { src: "/fotos/chamberi-3.jpg", alt: "Puestos de trabajo junto a un gran ventanal con plantas" },
+    ],
   },
   {
     slug: "malasana",
@@ -48,6 +54,11 @@ export const sedes: Sede[] = [
     horario: "Lunes a viernes 8:00–22:00 · Acceso 24/7 para residentes",
     destacados: ["Estudio de podcast", "Sala de eventos", "Café de especialidad", "Pet friendly"],
     tono: "naranja",
+    fotos: [
+      { src: "/fotos/malasana-1.jpg", alt: "Sala diáfana con mesas compartidas y guirnaldas de luces" },
+      { src: "/fotos/malasana-2.jpg", alt: "Dos personas charlando con el portátil en la zona de café" },
+      { src: "/fotos/malasana-3.jpg", alt: "Loft con paredes de ladrillo, lámparas industriales y escalera" },
+    ],
   },
   {
     slug: "castellana",
@@ -64,6 +75,11 @@ export const sedes: Sede[] = [
     horario: "Lunes a viernes 7:00–21:00 · Acceso 24/7 para residentes",
     destacados: ["Vistas panorámicas", "Recepción", "Oficinas privadas", "Parking"],
     tono: "tinta",
+    fotos: [
+      { src: "/fotos/castellana-1.jpg", alt: "Sala de reuniones con mesa de madera y vistas a la ciudad" },
+      { src: "/fotos/castellana-2.jpg", alt: "Puestos de trabajo frente a ventanales con vistas panorámicas" },
+      { src: "/fotos/castellana-3.jpg", alt: "Sala de juntas acristalada con mesa larga" },
+    ],
   },
   {
     slug: "lavapies",
@@ -80,6 +96,11 @@ export const sedes: Sede[] = [
     horario: "Lunes a viernes 8:00–20:00",
     destacados: ["Patio verde", "Bicicletero", "Biblioteca", "Comunidad pequeña"],
     tono: "salvia",
+    fotos: [
+      { src: "/fotos/lavapies-1.jpg", alt: "Espacio de trabajo con suelo de madera y muchas plantas" },
+      { src: "/fotos/lavapies-2.jpg", alt: "Sala con alfombra, bombillas colgantes y mesas de trabajo" },
+      { src: "/fotos/lavapies-3.jpg", alt: "Grupo de personas trabajando en una mesa comunitaria" },
+    ],
   },
 ];
 

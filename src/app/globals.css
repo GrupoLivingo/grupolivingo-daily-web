@@ -128,45 +128,16 @@ em { font-style: normal; color: var(--orange); }
 .hero-mosaic { display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: 1fr 1fr; gap: 16px; height: 540px; }
 .hero-mosaic > :first-child { grid-row: span 2; }
 .hero-mosaic .visual { height: 100%; aspect-ratio: auto; }
+.hero-mosaic > :nth-child(2) { border-top-right-radius: 80px; }
 
-/* Visual placeholder */
-.visual { border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; }
-.visual svg { width: 100%; height: 100%; }
+/* Fotos */
+.visual { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3; background: var(--cream-2); }
+.visual img { object-fit: cover; }
 .visual-tall { aspect-ratio: 4 / 5; }
-.v-frame { stroke-width: 5; }
-.v-sun { fill: var(--orange); }
-.visual-arena .v-wall { fill: var(--sand); }
-.visual-arena .v-window { fill: #fbf3e6; }
-.visual-arena .v-frame { stroke: var(--sand); }
-.visual-arena .v-floor { fill: #c9a982; }
-.visual-arena .v-desk, .visual-arena .v-lamp { fill: var(--ink); }
-.visual-arena .v-plant { fill: #6f8a5c; }
-.visual-arena .v-pot { fill: var(--ink-2); }
-
-.visual-naranja .v-wall { fill: var(--orange); }
-.visual-naranja .v-window { fill: #ffd2b5; }
-.visual-naranja .v-frame { stroke: var(--orange); }
-.visual-naranja .v-floor { fill: #d4500d; }
-.visual-naranja .v-desk, .visual-naranja .v-lamp { fill: var(--ink); }
-.visual-naranja .v-sun { fill: var(--cream); }
-.visual-naranja .v-plant { fill: var(--ink); }
-.visual-naranja .v-pot { fill: var(--cream); }
-
-.visual-tinta .v-wall { fill: var(--ink); }
-.visual-tinta .v-window { fill: #33373b; }
-.visual-tinta .v-frame { stroke: var(--ink); }
-.visual-tinta .v-floor { fill: #2a2d30; }
-.visual-tinta .v-desk, .visual-tinta .v-lamp { fill: var(--cream); }
-.visual-tinta .v-plant { fill: #8aa477; }
-.visual-tinta .v-pot { fill: var(--orange); }
-
-.visual-salvia .v-wall { fill: var(--sage); }
-.visual-salvia .v-window { fill: #eef2e8; }
-.visual-salvia .v-frame { stroke: var(--sage); }
-.visual-salvia .v-floor { fill: #9fb08f; }
-.visual-salvia .v-desk, .visual-salvia .v-lamp { fill: var(--ink); }
-.visual-salvia .v-plant { fill: #4f6b40; }
-.visual-salvia .v-pot { fill: var(--orange); }
+.sede-card .visual img { transition: transform 0.5s; }
+.sede-card:hover .visual img { transform: scale(1.04); }
+.galeria-section { padding-bottom: 16px; }
+.galeria { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 
 /* Sedes */
 .sedes-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
@@ -326,7 +297,7 @@ em { font-style: normal; color: var(--orange); }
   body { font-size: 16px; }
   .sedes-grid, .sedes-grid.three, .planes-grid, .servicios-grid, .planes-mini, .sede-info { grid-template-columns: 1fr; }
   .servicio:nth-child(2n) { padding-left: 0; border-left: 0; }
-  .form { grid-template-columns: 1fr; }
+  .form, .galeria { grid-template-columns: 1fr; }
   .cta-card { padding: 24px 20px; }
   .stats { gap: 24px; }
   .hero-mosaic { height: 300px; }
