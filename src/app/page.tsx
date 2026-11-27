@@ -220,7 +220,7 @@ export default function Home() {
             <p className="empresas-lead">
               Diseñamos, amueblamos y gestionamos tu oficina. Tú solo te preocupas de tu negocio. Contrato flexible que crece contigo.
             </p>
-            <PrefillButton values={{ tipo: "oficina" }} className="btn btn-orange">Hablar con nuestro equipo</PrefillButton>
+            <PrefillButton values={{ tipo: "oficina" }} className="btn btn-accent">Hablar con nuestro equipo</PrefillButton>
           </div>
           <ul className="empresas-list">
             <li><Icon name="building" /><div><strong>Oficina lista en 2 semanas</strong><span>Mobiliario, red y señalética con tu marca.</span></div></li>

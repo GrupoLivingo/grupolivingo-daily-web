@@ -17,7 +17,7 @@ Requiere Node 22+. Hecho con Next.js 16 (App Router) y CSS propio, sin dependenc
 ## Dónde cambiar cosas
 
 - **Contenido** (sedes, precios, salas, eventos, opiniones, cifras, logos, promoción, FAQ, datos de contacto y número de WhatsApp): todo en `src/lib/data.ts`. **Ahora mismo es contenido de ejemplo**, incluidas las opiniones, la valoración de Google, las cifras y los logos de empresas: hay que sustituirlos por datos reales antes del lanzamiento.
-- **Colores y tipografía**: variables al principio de `src/app/globals.css` (crema `#f8f4ee`, tinta `#1a1c1e`, naranja `#ff6a1a`).
+- **Colores y tipografía**: variables al principio de `src/app/globals.css`. Paleta Cobalto: blanco roto `#F5F3EF`, tinta `#15171C`, cobalto `#2F55E6` (acento), niebla `#DCE2F2` (apoyo). Para cambiar el acento basta con tocar las variables `--accent*`.
 - **Fotos de las sedes**: en `public/fotos/` (3 por sede, 1600×1200) y listadas en el campo `fotos` de cada sede en `src/lib/data.ts`. Para cambiarlas, sustituye los archivos manteniendo el nombre o cambia la ruta y el texto alternativo en `data.ts`.
 
 ### Créditos de las fotos

@@ -30,7 +30,7 @@ export function MobileMenu() {
           {links.map(([href, label]) => (
             <Link key={href} href={href} onClick={() => setOpen(false)}>{label}</Link>
           ))}
-          <Link href="/#visita" className="btn btn-orange" onClick={() => setOpen(false)}>Reservar visita</Link>
+          <Link href="/#visita" className="btn btn-accent" onClick={() => setOpen(false)}>Reservar visita</Link>
         </nav>
       )}
     </div>

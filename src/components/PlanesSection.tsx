@@ -35,7 +35,7 @@ export function PlanesSection() {
               <ul>
                 {p.incluye.map((i) => <li key={i}>{i}</li>)}
               </ul>
-              <PrefillButton values={{ tipo: p.id }} className={`btn ${p.destacado ? "btn-orange" : "btn-dark"} btn-block`}>
+              <PrefillButton values={{ tipo: p.id }} className={`btn ${p.destacado ? "btn-accent" : "btn-dark"} btn-block`}>
                 Empezar
               </PrefillButton>
             </article>

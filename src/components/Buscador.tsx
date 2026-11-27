@@ -38,7 +38,7 @@ export function Buscador({ sedes }: { sedes: Pick<Sede, "slug" | "barrio">[] }) 
         <span>Cuándo</span>
         <input type="date" value={fecha} onChange={(e) => setFecha(e.target.value)} />
       </label>
-      <button type="submit" className="btn btn-orange">Ver disponibilidad</button>
+      <button type="submit" className="btn btn-accent">Ver disponibilidad</button>
     </form>
   );
 }

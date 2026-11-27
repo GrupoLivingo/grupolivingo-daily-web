@@ -81,7 +81,7 @@ export function VisitaForm({ sedes, sedeInicial }: { sedes: Pick<Sede, "slug" | 
         <textarea id="mensaje" name="mensaje" rows={3} placeholder="Somos un equipo de 4, buscamos oficina privada…" />
       </div>
       <div className="field-full form-footer">
-        <button type="submit" className="btn btn-orange" disabled={pending}>
+        <button type="submit" className="btn btn-accent" disabled={pending}>
           {pending ? "Enviando…" : "Quiero visitarlo"}
         </button>
         {state.message && !state.ok && <p className="field-error" aria-live="polite">{state.message}</p>}

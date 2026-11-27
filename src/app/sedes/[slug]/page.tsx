@@ -51,7 +51,7 @@ export default async function SedePage({ params }: PageProps<"/sedes/[slug]">) {
                 ))}
               </ul>
               <div className="hero-actions">
-                <PrefillButton values={{ sede: sede.slug }} className="btn btn-orange">Reservar visita</PrefillButton>
+                <PrefillButton values={{ sede: sede.slug }} className="btn btn-accent">Reservar visita</PrefillButton>
                 <PrefillButton values={{ sede: sede.slug, tipo: "daypass" }} className="btn btn-ghost">Probar un día · 18 €</PrefillButton>
               </div>
             </div>
