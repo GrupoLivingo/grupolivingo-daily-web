@@ -1,6 +1,8 @@
 # daily · Coworking en Madrid
 
-Web de la marca **daily**: landing con sedes, planes, servicios, FAQ y formulario para reservar visita, más una página por sede (`/sedes/[slug]`).
+Web de la marca **daily**. La portada incluye: franja de promoción, buscador (sede, tipo de espacio y fecha), logos de empresas, tipos de espacio, sedes, cifras, planes con pago mensual/anual y tabla comparativa, oficina virtual, salas de reuniones por horas, sección para empresas, servicios, agenda de eventos, opiniones, FAQ y formulario de visita. Cada sede tiene su página (`/sedes/[slug]`) con galería, indicador de "Abierto ahora", mapa, planes y salas con precio por hora.
+
+Extras: botón flotante de WhatsApp, barra fija de "Llamar / Reservar visita" y menú desplegable en móvil, y suscripción a la newsletter en el pie.
 
 ## Desarrollo
 
@@ -14,7 +16,7 @@ Requiere Node 22+. Hecho con Next.js 16 (App Router) y CSS propio, sin dependenc
 
 ## Dónde cambiar cosas
 
-- **Contenido** (sedes, precios, servicios, FAQ): `src/lib/data.ts` — ahora mismo es contenido de ejemplo.
+- **Contenido** (sedes, precios, salas, eventos, opiniones, cifras, logos, promoción, FAQ, datos de contacto y número de WhatsApp): todo en `src/lib/data.ts`. **Ahora mismo es contenido de ejemplo**, incluidas las opiniones, la valoración de Google, las cifras y los logos de empresas: hay que sustituirlos por datos reales antes del lanzamiento.
 - **Colores y tipografía**: variables al principio de `src/app/globals.css` (crema `#f8f4ee`, tinta `#1a1c1e`, naranja `#ff6a1a`).
 - **Fotos de las sedes**: en `public/fotos/` (3 por sede, 1600×1200) y listadas en el campo `fotos` de cada sede en `src/lib/data.ts`. Para cambiarlas, sustituye los archivos manteniendo el nombre o cambia la ruta y el texto alternativo en `data.ts`.
 
@@ -36,4 +38,5 @@ Fotos de ejemplo de [Unsplash](https://unsplash.com) (licencia Unsplash: uso com
 | lavapies-1 | photo-1604328698692-f76ea9498e76 |
 | lavapies-2 | photo-1600508774634-4e11d34730e2 |
 | lavapies-3 | photo-1568992687947-868a62a9f521 |
-- **Formulario de visita**: `src/app/actions.ts` valida los datos y por ahora solo los registra en el log del servidor. Pendiente conectarlo a email/CRM/base de datos.
+- **Formulario de visita y newsletter**: `src/app/actions.ts` valida los datos y por ahora solo los registra en el log del servidor. Pendiente conectarlos a email/CRM/base de datos.
+- **Relleno automático del formulario**: el buscador, los planes, las salas y los botones de las sedes rellenan el formulario de visita con `prefillVisita()` (`src/lib/prefill.ts`).

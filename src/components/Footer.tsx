@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
-import { sedes } from "@/lib/data";
+import { sedes, contacto } from "@/lib/data";
+import { Newsletter } from "./Newsletter";
 
 export function Footer() {
   return (
@@ -9,6 +10,8 @@ export function Footer() {
         <div>
           <Logo size="lg" invert />
           <p className="footer-claim">Espacios para trabajar bien, cada día.</p>
+          <p className="footer-nl-title">Eventos y novedades, una vez al mes</p>
+          <Newsletter />
         </div>
         <div>
           <h3>Sedes</h3>
@@ -24,7 +27,9 @@ export function Footer() {
           <h3>daily</h3>
           <ul>
             <li><Link href="/#planes">Planes y precios</Link></li>
-            <li><Link href="/#servicios">Servicios</Link></li>
+            <li><Link href="/#salas">Salas de reuniones</Link></li>
+            <li><Link href="/#empresas">Para empresas</Link></li>
+            <li><Link href="/#comunidad">Eventos</Link></li>
             <li><Link href="/#faq">Preguntas frecuentes</Link></li>
             <li><Link href="/#visita">Reservar visita</Link></li>
           </ul>
@@ -32,8 +37,9 @@ export function Footer() {
         <div>
           <h3>Contacto</h3>
           <ul>
-            <li><a href="mailto:hola@daily.example">hola@daily.example</a></li>
-            <li><a href="tel:+34910000000">+34 910 000 000</a></li>
+            <li><a href={`mailto:${contacto.email}`}>{contacto.email}</a></li>
+            <li><a href={`tel:${contacto.telefonoHref}`}>{contacto.telefono}</a></li>
+            <li><a href={`https://wa.me/${contacto.whatsapp}`} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
             <li>Madrid</li>
           </ul>
         </div>
